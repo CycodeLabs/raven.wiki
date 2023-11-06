@@ -1,6 +1,3 @@
-# Query Library
-
-
 ## Introduction
 This wiki page provides documentation for the query library used in RAVEN. The query library contains research-based queries with information about query structure, tags, severity levels, and more.
 
