@@ -1,5 +1,5 @@
 ## Introduction
-This wiki page provides documentation for the query library used in RAVEN. The query library contains research-based queries with information about query structure, tags, severity levels, and more.
+This wiki page provides documentation for the query library used in RAVEN. The query library contains research-based queries with information about the query structure, tags, severity levels, and more.
 
 ## Query Structure
 A query in our library is structured as follows:
@@ -56,7 +56,7 @@ Severity levels help assess the impact of vulnerabilities on a scale from 0 (inf
 - `full-description`: A detailed description of the query.
 - `references`: Links to relevant documentation and resources.
 - `tags`: Tags associated with the vulnerability.
-- `query`: The actual Cypher query used to search for vulnerable workflows.
+- `query`: The actual Cypher query (Cypher is Neo4j's graph query language).
 
 ## Usage
 The query library is a critical component of RAVEN, helping us identify and mitigate vulnerabilities in GitHub actions. We encourage users to leverage these queries to enhance the security of their projects.
