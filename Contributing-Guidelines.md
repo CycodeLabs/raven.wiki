@@ -24,7 +24,7 @@ Pull requests are the best way to propose changes to the codebase (we use [GitHu
 
 ## Report issues using GitHub's [issues](https://github.com/cycodelabs/raven/issues)
 
-We use GitHub issues to track public bugs and feature requests. Report a new issue by [opening a new issue](https://github.com/CycodeLabs/raven/issues/new/choose); it's that easy!
+We use GitHub issues to track public bugs and feature requests. Create a new issue by [opening a new issue](https://github.com/CycodeLabs/raven/issues/new/choose); it's that easy!
 
 ## Conventions
 We follow the [A Simplified Convention for Naming Branches and Commits in Git](https://dev.to/varbsan/a-simplified-convention-for-naming-branches-and-commits-in-git-il4) for branch names and PR titles.
