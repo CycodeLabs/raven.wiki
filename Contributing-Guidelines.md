@@ -30,7 +30,7 @@ We use GitHub issues to track public bugs and feature requests. Create a new iss
 We follow the [A Simplified Convention for Naming Branches and Commits in Git](https://dev.to/varbsan/a-simplified-convention-for-naming-branches-and-commits-in-git-il4) for branch names and PR titles.
 
 ### Branch Name
-Branch names should follow the next regex: `^(feature|bugfix|hotfix|test)\/[a-z0-9._-]+$`.
+Branch names should follow the next regex: `^(feat|fix|refactor|chore|docs|test|library)\/[a-z0-9._-]+$`.
 
 The branch name must start with a `feature`, `bugfix`, `hotfix`, or `test` prefix followed by `/` and then a description.
 
