@@ -44,7 +44,7 @@ After that, a `: ` and a short description of the PR.
 ## CLA (Contributor License Agreement)
 A Contributor License Agreement (CLA) is a legal document that outlines the terms and conditions under which a contributor submits their work, such as code, documentation, or other materials, to a project.
 
-Before submitting any Pull Request, please take a look at our [CLA document](https://github.com/CycodeLabs/raven/files/13947729/Cycode.Raven.-.CLA.pdf). Please fill it out and send it to research@cycode.com.
+Before submitting any Pull Request, please take a look at our [CLA document](https://github.com/CycodeLabs/raven/files/13947729/Cycode.Raven.-.CLA.pdf), fill it out and send it to research@cycode.com.
 After that, you are good to go.
 
 
