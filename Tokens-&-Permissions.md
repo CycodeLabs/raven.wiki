@@ -5,7 +5,7 @@ The following will describe the permissions required by Raven.
 
 ### Public Repositories
 
-Only a valid access token is required, with no additional permissions necessary.
+Only a valid access token is required, no additional permissions are necessary.
 
 ### Private Repositories
 
