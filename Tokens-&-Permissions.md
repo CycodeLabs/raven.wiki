@@ -10,7 +10,7 @@ Only a valid access token is required, with no additional permissions necessary.
 ### Private Repositories
 
 #### Fine-grained personal access tokens (Recommended)
-Create a new fine-grained token and select repositories that you wish to scan. Then, grant a `Contents` read permission.
+Create a new fine-grained token and select repositories that you wish to scan. Then, grant a `Contents: read` permission.
 
 #### Personal access token (Not Recommended)
 Create a new classic token and choose the `repo` permission. This method is not recommended as it grants complete control over all the private repositories.
